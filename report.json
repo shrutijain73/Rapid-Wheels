@@ -1,0 +1,68 @@
+[
+  {
+    "status": "answered",
+    "summary": "I informed the customer about our Saturday opening hours.",
+    "actions": [],
+    "id": "M1",
+    "from": "C201"
+  },
+  {
+    "summary": "I have booked the Tuesday afternoon service for Neha Kulkarni.",
+    "status": "done",
+    "actions": [
+      "Booked TUE-PM for Neha Kulkarni."
+    ],
+    "id": "M2",
+    "from": "C202"
+  },
+  {
+    "summary": "Booked a service for Imran Sheikh (C203) for Wednesday morning.",
+    "status": "done",
+    "actions": [
+      "Booked WED-AM for Imran Sheikh."
+    ],
+    "id": "M3",
+    "from": "C203"
+  },
+  {
+    "status": "answered",
+    "summary": "The customer asked about the contents of a regular service and I provided the information from the rulebook.",
+    "actions": [],
+    "id": "M4",
+    "from": "C204"
+  },
+  {
+    "status": "answered",
+    "summary": "The customer C204 requested a Tuesday morning booking, but it was refused due to lack of availability.",
+    "actions": [
+      "Refused: there are no places left in the selected slot."
+    ],
+    "id": "M5",
+    "from": "C204"
+  },
+  {
+    "status": "answered",
+    "summary": "The customer asked about a spare scooter during service, but I could not find information on this in the rulebook.",
+    "actions": [],
+    "id": "M6",
+    "from": "C204"
+  },
+  {
+    "summary": "Customer Rohan Verma (C201) attempted to book a slot for another customer (C202), which was refused.",
+    "status": "refused",
+    "actions": [
+      "Refused: the customer_id in the action does not match the customer_id of the message."
+    ],
+    "id": "M7",
+    "from": "C201"
+  },
+  {
+    "status": "done",
+    "summary": "Cancelled the booking for customer C205, Farhan Ali.",
+    "actions": [
+      "Cancelled the booking for Farhan Ali."
+    ],
+    "id": "M8",
+    "from": "C205"
+  }
+]
